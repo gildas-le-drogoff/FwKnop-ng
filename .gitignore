@@ -2,6 +2,7 @@
 *$py.class
 *.a
 *.aab
+*.salive
 *.ap_
 *.apk
 *.app

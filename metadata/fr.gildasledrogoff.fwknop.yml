@@ -29,6 +29,10 @@ Builds:
     versionCode: 41
     commit: b97a621f48e3996cbb9b959dc9856a928d847f5e
     subdir: app
+    sudo:
+      - apt-get update
+      - apt-get install -y openjdk-25-jdk-headless
+      - update-java-alternatives -a
     gradle:
       - yes
 
@@ -43,9 +47,19 @@ Builds:
     gradle:
       - yes
 
+  - versionName: 2.1.5
+    versionCode: 43
+    commit: a62f8aa24e9d5bb58a22701ce82c60425cbd9d95
+    subdir: app
+    sudo:
+      - apt-get update
+      - apt-get install -y openjdk-25-jdk-headless
+      - update-java-alternatives -a
+    gradle:
+      - yes
 AllowedAPKSigningKeys: 7066ac35e46752fd523b945724c9b9e5184d4793fba407933e83c1f776d0beec
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+\.[0-9]+$
-CurrentVersion: 2.1.4
-CurrentVersionCode: 42
+CurrentVersion: 2.1.5
+CurrentVersionCode: 43

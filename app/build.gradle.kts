@@ -50,8 +50,8 @@ android {
         applicationId = "fr.gildasledrogoff.fwknop"
         minSdk = 29
         targetSdk = 37
-        versionCode = 42
-        versionName = "2.1.4"
+        versionCode = 43
+        versionName = "2.1.5"
         testInstrumentationRunner = "fr.gildasledrogoff.fwknop.HiltTestRunner"
         buildConfigField("String", "GIT_HASH", "\"$gitHash\"")
         buildConfigField("String", "GIT_DATE", "\"$gitDate\"")
@@ -233,6 +233,7 @@ dependencies {
 
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
+    ksp(libs.kotlin.metadata.jvm)
     implementation(libs.androidx.hilt.viewmodel.compose)
 
     implementation(libs.room.runtime)
